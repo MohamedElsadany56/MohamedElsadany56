@@ -43,6 +43,18 @@ I turn raw business and operational data into clean models, clear dashboards and
 
 ## 📊 Featured Projects
 
+### Egyptian Fintech App Reviews · Power BI / Python
+5-page Power BI dashboard built on **71,749 Google Play reviews** of five Egyptian fintech apps: InstaPay, Vodafone Cash, Telda, valU and Fawry.
+- Scraped, cleaned and labelled Arabic, English and Franco-Arabic reviews, then found six complaint surges and their causes. InstaPay 1.12.0 alone brought about 1,200 one-star reviews in two weeks.
+- Showed that **6.6% of 4–5★ written reviews describe a real problem**, which star ratings hide. Sentiment models (CAMeLBERT, Twitter-RoBERTa) ran on Google Colab with a GPU.
+- Star-schema model with DAX measures, and 14 recommendations, each tied to a number from the reviews.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MohamedElsadany56/egypt-fintech-reviews/main/images/dashboard_overview.png" alt="Pulse of Egyptian Fintech dashboard overview page in Power BI" width="700" />
+</p>
+
+[Live dashboard](https://app.powerbi.com/view?r=eyJrIjoiMWJlYzBkNTctOWRmMS00ZDllLTk2MzAtNDJjN2Q1MjEyZGFjIiwidCI6IjJiNzczZDk5LWYyMjktNDcwNC1iNTYyLTVhMzE5ODgzMTc3OSIsImMiOjh9) · [Repo](https://github.com/MohamedElsadany56/egypt-fintech-reviews)
+
 ### Pharmacy Sales Analytics Dashboard · Power BI
 6-page executive dashboard for a European pharmacy retailer: **€8.63M revenue, €2.42M margin, 445K+ units across 8 countries**.
 - Star-schema model built in Power Query; DAX time intelligence (YoY, MoM, YTD, MTD) with dynamic KPI cards.
