@@ -34,6 +34,7 @@ I turn raw business and operational data into clean models, clear dashboards and
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logoColor=white)
@@ -42,6 +43,18 @@ I turn raw business and operational data into clean models, clear dashboards and
 ---
 
 ## 📊 Featured Projects
+
+### Cilantro Café Customer Reviews · Python / NLP / Power BI
+3-page Power BI dashboard built on **38,000+ Google Maps reviews** from **66 Cilantro café branches** across Egypt.
+- Scraped reviews by Google Place ID after the name search silently pulled the wrong branch. Verified 60+ Google listings by hand against Cilantro's official list of 34.
+- Sentiment in Arabic, English and Franco-Arabic with a separate open-source model per language and a star-rating fallback, **96% accurate** against 130 hand-labelled reviews. Complaints tagged into 12 topics.
+- Found that **billing mentions are 69% negative**, waiting complaints rose from 0.96 to 1.56 per 100 comments, and **6 branches** dropped 0.25★ or more in the last 12 months.
+
+<p align="center">
+  <img src="images/cilantro-dashboard.png" alt="Cilantro Customer Reviews dashboard overview page in Power BI" width="700" />
+</p>
+
+[Live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNWQ5NjA0NTktZjUyNC00MjQwLTgyYzktOTExOGViMWZiN2RkIiwidCI6IjJiNzczZDk5LWYyMjktNDcwNC1iNTYyLTVhMzE5ODgzMTc3OSIsImMiOjh9) · [Repo](https://github.com/MohamedElsadany56/Cilantro_cafe_review_analysis)
 
 ### Egyptian Fintech App Reviews · Power BI / Python
 5-page Power BI dashboard built on **71,749 Google Play reviews** of five Egyptian fintech apps: InstaPay, Vodafone Cash, Telda, valU and Fawry.
