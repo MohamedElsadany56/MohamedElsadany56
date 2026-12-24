@@ -7,6 +7,8 @@ I turn raw business and operational data into clean models, clear dashboards and
 
 🏆 1st Place, 19th Undergraduate Research Forum · 🥇 2× ECPC Finalist · 🎓 Dean's & President's Honor
 
+🌐 **[Portfolio](https://mohamedelsadany56.github.io/)** · 📈 **[Rakam Analytics](https://rakam-analytics.rakamanalytics.workers.dev/)**, my data analytics service for small businesses in Egypt
+
 ---
 
 ## 🧰 Toolkit
@@ -89,6 +91,8 @@ I turn raw business and operational data into clean models, clear dashboards and
 </p>
 
 ### Retail Data Warehouse & Market Basket Analysis · SQL / Power BI
+[Repo](https://github.com/MohamedElsadany56/Retail-Intelligence-DWH)
+
 5-page Retail Intelligence Dashboard: **$3.89M sales, 156K baskets, 2K active households**.
 - Star-schema warehouse (transactions, products, customers, stores, payments, dates) with staging and analytical layers.
 - Pages on executive KPIs, sales & product performance, customer segmentation, campaigns & coupons, and holiday impact.
@@ -139,10 +143,28 @@ Nighttime-light and internet-speed data to model infrastructure recovery (R² 0.
 
 ---
 
+## 🛠️ Software & Systems Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Rakam Analytics**](https://github.com/MohamedElsadany56/rakam-analytics) | Bilingual landing page for my analytics service, with animated charts and dark mode. [Live site](https://rakam-analytics.rakamanalytics.workers.dev/) | HTML · CSS · JavaScript |
+| [**Portfolio**](https://github.com/MohamedElsadany56/MohamedElsadany56.github.io) | My personal site in Arabic and English, with live GitHub stats. [Live site](https://mohamedelsadany56.github.io/) | HTML · CSS · JavaScript |
+| [**Balcony Plants**](https://github.com/MohamedElsadany56/balcony-plants) | Soil-moisture monitor that sends watering reminders on Telegram and logs readings with weather data to Google Sheets | Arduino · ESP8266 · C++ · Apps Script |
+| [**AutoCluster-OMP**](https://github.com/MohamedElsadany56/AutoCluster-OMP) | Research prototype that adds OpenMP parallelism to K-Means and Fuzzy C-Means code in C, then benchmarks and validates the result | Python · C · OpenMP |
+| [**Mini SQL Compiler**](https://github.com/MohamedElsadany56/MiniSQLCompiler) | Lexer, parser and semantic analyzer for a SQL-like language, with type checking and line-level error messages | Python |
+| [**ChatX**](https://github.com/MohamedElsadany56/Network_chatApp) | Multi-client chat app with group and private messages, encrypted traffic and saved history | Python · Sockets · Tkinter · SQLite |
+| [**pstree for xv6**](https://github.com/MohamedElsadany56/pstree_xv6) | New system call that prints the process tree with color-coded states and orphan detection | C · xv6 (RISC-V) |
+| [**Inventory Management System**](https://github.com/MohamedElsadany56/Data_Structure_Project) | Tracks spare parts and suppliers using linked lists, stacks, queues and binary search trees | C++ |
+| [**Pumping Lemma Tester**](https://github.com/MohamedElsadany56/PumpingLemmaDemonstrator) | Command-line tool that tests string patterns against the pumping lemma for regular languages | C++ |
+| [**Maze Generator**](https://github.com/MohamedElsadany56/MazeGenrator) | Generates mazes with DFS and shows BFS and A* solving them step by step | Python · Pygame |
+
+---
+
 ## 📫 Let's connect
 
 Open to **Data Analyst** and **BI Analyst** roles.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2384AF?style=for-the-badge)](https://mohamedelsadany56.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--goma-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohamed-goma/)
 [![Email](https://img.shields.io/badge/Email-elsadany5665@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elsadany5665@gmail.com)
 [![CV](https://img.shields.io/badge/CV-View-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1rfs5HLJTqCsMH_Z5MEA2TbEX_9J1SfvP/view?usp=sharing)
